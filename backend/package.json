@@ -1,0 +1,19 @@
+{
+  "name": "tiktok-tracker-backend",
+  "version": "1.0.0",
+  "description": "TikTok trending posts tracker - backend API & crawler",
+  "main": "src/index.js",
+  "type": "module",
+  "scripts": {
+    "dev": "node --watch src/index.js",
+    "start": "node src/index.js"
+  },
+  "dependencies": {
+    "sql.js": "^1.11.0",
+    "cors": "^2.8.5",
+    "express": "^4.21.0",
+    "json2csv": "^6.0.0-alpha.2",
+    "playwright": "^1.49.0",
+    "uuid": "^11.0.0"
+  }
+}

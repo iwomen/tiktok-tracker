@@ -1,0 +1,37 @@
+[ 3938547ms] [ERROR] WebSocket connection to 'ws://localhost:3000/_next/webpack-hmr?id=-L3VFJzT94-_EwsWpmoDu' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_client_17643121._.js:10878
+[ 3941917ms] [ERROR] WebSocket connection to 'ws://localhost:3000/_next/webpack-hmr?id=-L3VFJzT94-_EwsWpmoDu' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_client_17643121._.js:10878
+[ 3945273ms] [ERROR] WebSocket connection to 'ws://localhost:3000/_next/webpack-hmr?id=-L3VFJzT94-_EwsWpmoDu' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_client_17643121._.js:10878
+[ 3948624ms] [ERROR] WebSocket connection to 'ws://localhost:3000/_next/webpack-hmr?id=-L3VFJzT94-_EwsWpmoDu' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_client_17643121._.js:10878
+[ 3951985ms] [ERROR] WebSocket connection to 'ws://localhost:3000/_next/webpack-hmr?id=-L3VFJzT94-_EwsWpmoDu' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_client_17643121._.js:10878
+[ 3959337ms] [ERROR] WebSocket connection to 'ws://localhost:3000/_next/webpack-hmr?id=-L3VFJzT94-_EwsWpmoDu' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_client_17643121._.js:10878
+[ 3966689ms] [ERROR] WebSocket connection to 'ws://localhost:3000/_next/webpack-hmr?id=-L3VFJzT94-_EwsWpmoDu' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_client_17643121._.js:10878
+[ 3974059ms] [ERROR] WebSocket connection to 'ws://localhost:3000/_next/webpack-hmr?id=-L3VFJzT94-_EwsWpmoDu' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_client_17643121._.js:10878
+[ 3984681ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://localhost:3001/api/tasks:0
+[ 3984682ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://localhost:3001/api/videos?sort=last_collected_at&order=desc&page=1&pageSize=12:0
+[ 3984935ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://localhost:3001/api/videos?sort=last_collected_at&order=desc&page=1&pageSize=12:0
+[ 3996739ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://localhost:3001/api/tasks:0
+[ 3996763ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://localhost:3001/api/videos?sort=last_collected_at&order=desc&page=1&pageSize=12:0
+[ 3997011ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://localhost:3001/api/videos?sort=last_collected_at&order=desc&page=1&pageSize=12:0
+[ 4014063ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://localhost:3001/api/tasks:0
+[ 4014074ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://localhost:3001/api/videos?sort=last_collected_at&order=desc&page=1&pageSize=12:0
+[ 4014309ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://localhost:3001/api/videos?sort=last_collected_at&order=desc&page=1&pageSize=12:0
+[ 4056688ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://localhost:3001/api/tasks:0
+[ 4056713ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://localhost:3001/api/videos?sort=last_collected_at&order=desc&page=1&pageSize=12:0
+[ 4056969ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://localhost:3001/api/videos?sort=last_collected_at&order=desc&page=1&pageSize=12:0
+[ 4064410ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://localhost:3001/api/tasks:0
+[ 4064433ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://localhost:3001/api/videos?sort=last_collected_at&order=desc&page=1&pageSize=12:0
+[ 4064687ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://localhost:3001/api/videos?sort=last_collected_at&order=desc&page=1&pageSize=12:0
+[ 4066741ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://localhost:3001/api/tasks:0
+[ 4068056ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://localhost:3001/api/videos?sort=last_collected_at&order=desc&page=1&pageSize=12:0
+[ 4070399ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://localhost:3001/api/videos?sort=last_collected_at&order=desc&page=1&pageSize=12:0
+[ 4079186ms] [ERROR] WebSocket connection to 'ws://localhost:3000/_next/webpack-hmr?id=sUb6yGsWEuH10eOBWTeyV' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_client_17643121._.js:10878
+[ 4125858ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://localhost:3001/api/tasks:0
+[ 4125859ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://localhost:3001/api/videos?sort=last_collected_at&order=desc&page=1&pageSize=12:0
+[ 4126089ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://localhost:3001/api/videos?sort=last_collected_at&order=desc&page=1&pageSize=12:0
+[ 4142726ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://localhost:3001/api/tasks:0
+[ 4142749ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://localhost:3001/api/videos?sort=last_collected_at&order=desc&page=1&pageSize=12:0
+[ 4142998ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://localhost:3001/api/videos?sort=last_collected_at&order=desc&page=1&pageSize=12:0
+[ 4826714ms] [ERROR] WebSocket connection to 'ws://localhost:3000/_next/webpack-hmr?id=ylvgRGLat9ePvRafO9ZGq' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_client_17643121._.js:10878
+[ 4830071ms] [ERROR] WebSocket connection to 'ws://localhost:3000/_next/webpack-hmr?id=ylvgRGLat9ePvRafO9ZGq' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_client_17643121._.js:10878
+[ 4834703ms] [ERROR] WebSocket connection to 'ws://localhost:3000/_next/webpack-hmr?id=ylvgRGLat9ePvRafO9ZGq' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_client_17643121._.js:10878
+[ 4838062ms] [ERROR] WebSocket connection to 'ws://localhost:3000/_next/webpack-hmr?id=ylvgRGLat9ePvRafO9ZGq' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_client_17643121._.js:10878

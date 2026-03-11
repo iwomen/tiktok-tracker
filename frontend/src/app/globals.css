@@ -1,0 +1,56 @@
+@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap');
+
+:root {
+  --bg-top: #f7f1e8;
+  --bg-bottom: #efe1cf;
+  --surface-strong: rgba(255, 252, 247, 0.88);
+  --surface-soft: rgba(247, 235, 221, 0.88);
+  --border: rgba(127, 107, 84, 0.18);
+  --accent: #be3c21;
+  --accent-soft: rgba(190, 60, 33, 0.1);
+  --text-primary: #201913;
+  --text-secondary: #6a5a49;
+  --shadow-soft: 0 18px 40px rgba(72, 49, 23, 0.08);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  min-height: 100%;
+  background:
+    radial-gradient(circle at top left, rgba(214, 108, 70, 0.14), transparent 30%),
+    radial-gradient(circle at top right, rgba(118, 84, 49, 0.12), transparent 28%),
+    linear-gradient(180deg, var(--bg-top), var(--bg-bottom));
+}
+
+body {
+  min-height: 100vh;
+  margin: 0;
+  color: var(--text-primary);
+  font-family: 'Manrope', sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+}
+
+a {
+  color: inherit;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    scroll-behavior: auto !important;
+    transition-duration: 0.01ms !important;
+  }
+}

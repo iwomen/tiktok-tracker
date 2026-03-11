@@ -1,0 +1,55 @@
+- generic [active] [ref=e1]:
+  - main [ref=e2]:
+    - generic [ref=e3]:
+      - generic [ref=e4]:
+        - generic [ref=e5]:
+          - paragraph [ref=e6]: TikTok Ops Workbench
+          - heading "爆款素材采集工作台" [level=1] [ref=e7]
+          - paragraph [ref=e8]: 面向短视频运营的素材库。先抓关键词、标签、账号，再按点赞、时间、收藏和备注做人工筛选。
+        - generic [ref=e9]:
+          - generic [ref=e10]:
+            - text: 素材总数
+            - strong [ref=e11]: "0"
+          - generic [ref=e12]:
+            - text: 任务数
+            - strong [ref=e13]: "0"
+          - generic [ref=e14]:
+            - text: 运行中
+            - strong [ref=e15]: "0"
+      - navigation [ref=e16]:
+        - button "采集页" [ref=e17] [cursor=pointer]
+        - button "结果库" [ref=e18] [cursor=pointer]
+        - button "任务记录" [ref=e19] [cursor=pointer]
+      - generic [ref=e20]:
+        - generic [ref=e21]:
+          - generic [ref=e22]:
+            - heading "创建采集任务" [level=2] [ref=e23]
+            - paragraph [ref=e24]: 串行执行，结果自动入库并去重。
+          - generic [ref=e25]:
+            - generic [ref=e26]: 采集来源
+            - generic [ref=e27]:
+              - button "关键词" [ref=e28] [cursor=pointer]
+              - button "标签" [ref=e29] [cursor=pointer]
+              - button "账号" [ref=e30] [cursor=pointer]
+          - generic [ref=e31]:
+            - generic [ref=e32]: 输入模式
+            - generic [ref=e33]:
+              - button "手动单次" [ref=e34] [cursor=pointer]
+              - button "文本批量" [ref=e35] [cursor=pointer]
+          - generic [ref=e36]:
+            - generic [ref=e37]: 输入内容
+            - 'textbox "例如: skincare hooks" [ref=e38]'
+          - generic [ref=e39]:
+            - generic [ref=e40]:
+              - generic [ref=e41]: 最低点赞数
+              - spinbutton [ref=e42]: "1000"
+            - generic [ref=e43]:
+              - generic [ref=e44]: 最近抓取条数
+              - spinbutton [disabled] [ref=e45]: "30"
+          - button "开始采集" [ref=e46] [cursor=pointer]
+        - complementary [ref=e47]:
+          - generic [ref=e48]:
+            - heading "当前任务" [level=2] [ref=e49]
+            - paragraph [ref=e50]: 创建任务后会在这里显示。
+          - generic [ref=e51]: 还没有选中的任务。
+  - alert [ref=e52]
